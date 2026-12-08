@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Mj Agro Inputs for fertilizers, pesticides and farm advice. Call or WhatsApp +256 700 142 073.">
+    <title>Contact | Mj Agro Inputs</title>
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="index.html" class="logo">
+            <img src="images/logo.png" alt="Mj Agro Input logo" width="80" height="48">
+            Mj <span>Agro</span> Inputs
+        </a>
+        <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a class="active" href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section class="page-banner">
+        <p class="eyebrow">Get in touch</p>
+        <h1>Contact Mj Agro Inputs</h1>
+        <p>Ask about products, prices or the right chemical for your crop.</p>
+    </section>
+
+    <section class="section">
+        <div class="contact-grid">
+            <div class="contact-info">
+                <h2>Visit or message us</h2>
+                <p>
+                    We are based in Kayabwe, Mpigi District. You can walk into the shop,
+                    call, or send a WhatsApp message. We reply during working hours.
+                </p>
+
+                <div class="contact-detail">
+                    <strong>Location</strong>
+                    Kayabwe, Mpigi District (along Masaka road)
+                </div>
+                <div class="contact-detail">
+                    <strong>Phone / WhatsApp</strong>
+                    +256 700 142 073
+                </div>
+                <div class="contact-detail">
+                    <strong>Hours</strong>
+                    Everyday · 7:00 am - 6:00 pm
+                </div>
+                <div class="contact-detail">
+                    <strong>Email</strong>
+                    info@mjagroinputs.com
+                </div>
+
+                <p style="margin-top:20px;">
+                    <a class="btn" href="https://wa.me/256700142073?text=Hello%20Mj%20Agro%20Inputs%2C%20I%20would%20like%20to%20enquire%20about%20your%20products." target="_blank" rel="noopener">
+                        Chat on WhatsApp
+                    </a>
+                </p>
+            </div>
+
+            <form class="contact-form" id="contactForm" novalidate>
+                <h2>Send a message</h2>
+                <p style="color:var(--muted);font-size:0.9rem;margin-bottom:8px;">
+                    Fill the form and we will open WhatsApp with your message ready to send.
+                </p>
+
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" placeholder="Your name" required>
+                <small id="nameError" class="error"></small>
+
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" placeholder="07XX XXX XXX" required>
+                <small id="phoneError" class="error"></small>
+
+                <label for="subject">Subject</label>
+                <select id="subject" name="subject">
+                    <option value="Product enquiry">Product enquiry</option>
+                    <option value="Price check">Price check</option>
+                    <option value="Dosage advice">Dosage / application advice</option>
+                    <option value="Other">Other</option>
+                </select>
+
+                <label for="message">Your Message</label>
+                <textarea id="message" name="message" rows="5" placeholder="Which crop? Which product? Any other details..." required></textarea>
+                <small id="messageError" class="error"></small>
+
+                <button type="submit" class="btn">Send via WhatsApp →</button>
+                <p id="formFeedback" role="status" aria-live="polite"></p>
+            </form>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p><strong>Mj Agro Inputs</strong> - Your Trusted Partner in Agricultural Success.</p>
+    <p>Kayabwe, Mpigi District · Tel / WhatsApp: +256 700 142 073</p>
+    <p class="small">© <span class="year"></span> Mj Agro Inputs. Website by Nuwabiine Carolyne | Reg_No: 2026-B221-13356 <br> Web Development Practical Examination, Uganda Martyrs University.</p>
+</footer>
+
+</body>
+</html>

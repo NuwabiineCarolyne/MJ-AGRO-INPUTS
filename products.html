@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browse agricultural equipment, herbicides, pesticides, seeds, fertilizers and irrigation equipment at Mj Agro Inputs, Kayabwe.">
+    <title>Products | Mj Agro Inputs</title>
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="index.html" class="logo">
+            <img src="images/logo.png" alt="Mj Agro Input logo" width="80" height="48">
+            Mj <span>Agro</span> Inputs
+        </a>
+        <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a class="active" href="products.html">Products</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section class="page-banner">
+        <p class="eyebrow">What we supply</p>
+        <h1>Our Products</h1>
+        <p>Agricultural equipment, herbicides, pesticides, seeds, fertilizers and irrigation - your trusted partner in agricultural success.</p>
+    </section>
+
+    <section class="section">
+        <div class="menu-toolbar" role="group" aria-label="Filter products">
+            <label>Filter:</label>
+            <button type="button" class="filter-btn active" data-filter="all">All</button>
+            <button type="button" class="filter-btn" data-filter="equipment">Agricultural equipment</button>
+            <button type="button" class="filter-btn" data-filter="herbicide">Herbicides</button>
+            <button type="button" class="filter-btn" data-filter="pesticide">Pesticides &amp; fungicides</button>
+            <button type="button" class="filter-btn" data-filter="seeds">Seeds &amp; fertilizers</button>
+            <button type="button" class="filter-btn" data-filter="irrigation">Irrigation equipment</button>
+        </div>
+
+        <div class="product-grid" id="productGrid">
+
+            <!-- Agricultural equipment -->
+            <article class="product-card" data-category="equipment">
+                <img class="product-img" src="https://aegisagro.in/wp-content/uploads/2022/07/pets.webp" alt="Knapsack sprayer for farm use">
+                <div class="product-body">
+                    <span class="tag">Equipment</span>
+                    <h3>Knapsack Sprayer</h3>
+                    <p>16-litre sprayer for even application of herbicides and pesticides.</p>
+                    <button class="btn btn-small add-enquiry" data-product="Knapsack Sprayer" type="button">Ask about this</button>
+                </div>
+            </article>
+            <article class="product-card" data-category="equipment">
+                <img class="product-img" src="https://img.ltwebstatic.com/images3_spmp/2023/12/05/04/17017695870aa534590b879ef5e088fc3538182800.jpg" alt="Hoes, pangas and slashers farm hand tools">
+                <div class="product-body">
+                    <span class="tag">Equipment</span>
+                    <h3>Hoes, Pangas &amp; Slashers</h3>
+                    <p>Durable hand tools for land preparation and weeding.</p>
+                    <button class="btn btn-small add-enquiry" data-product="Hoes, Pangas and Slashers" type="button">Ask about this</button>
+                </div>
+            </article>
+            <article class="product-card" data-category="equipment">
+                <img class="product-img" src="https://img.freepik.com/premium-photo/garden-wheelbarrow-rake-backyard-house-housework-gardening-country-life_68196-8311.jpg" alt="Wheelbarrow for farm transport">
+                <div class="product-body">
+                    <span class="tag">Equipment</span>
+                    <h3>Wheelbarrows, Rakes &amp; Spades</h3>
+                    <p>Essential tools for moving soil, manure and harvests.</p>
+                    <button class="btn btn-small add-enquiry" data-product="Wheelbarrows, Rakes and Spades" type="button">Ask about this</button>
+                </div>
+            </article>
+            <article class="product-card" data-category="equipment">
+                <img class="product-img" src="https://tse2.mm.bing.net/th/id/OIP.gut9yZstsrPOc8YhO0gAsgHaEc?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Overalls, gumboots and gloves protective farm gear">
+                <div class="product-body">
+                    <span class="tag">Equipment</span>
+                    <h3>Overalls, Gumboots &amp; Gloves</h3>
+                    <p>Protective clothing for safe handling and application of chemicals.</p>
+                    <button class="btn btn-small add-enquiry" data-product="Overalls, Gumboots and Gloves" type="button">Ask about this</button>
+                </div>
+            </article>
+
+            <!-- Herbicides -->
+            <article class="product-card" data-category="herbicide">
+                <img class="product-img" src="images/client.jpg" alt="Herbicide bottles on agro shop shelf">
+                <div class="product-body">
+                    <span class="tag">Herbicide</span>
+                    <h3>Selective &amp; Non-selective Herbicides</h3>
+                    <p>Including glyphosate and crop-safe options for weed control.</p>
+                    <button class="btn btn-small add-enquiry" data-product="Herbicides" type="button">Ask about this</button>
+                </div>
+            </article>
+            <article class="product-card" data-category="herbicide">
+                <img class="product-img" src="https://tse2.mm.bing.net/th/id/OIP.ZQ3_SqcNKwnQfEyvaotWfwHaDA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Pre and post emergence weed control products">
+                <div class="product-body">
+                    <span class="tag">Herbicide</span>
+                    <h3>Pre- &amp; Post-emergence Weed Control</h3>
+                    <p>Products for clearing land before planting and managing weeds in the crop.</p>
+                    <button class="btn btn-small add-enquiry" data-product="Pre and Post-emergence Herbicides" type="button">Ask about this</button>
+                </div>
+            </article>
+
+            <!-- Pesticides & fungicides -->
+            <article class="product-card" data-category="pesticide">
+                <img class="product-img" src="https://cdn.tractorkarvan.com/tr:f-webp/images/Blogs/different-types-of-pesticides-used-in-india-importance-and-benefits/Fungicides.jpg" alt="Insecticide and fungicide products">
+                <div class="product-body">
+                    <span class="tag">Pesticide</span>
+                    <h3>Insecticides &amp; Fungicides</h3>
+                    <p>Control of insects and fungal diseases on maize, beans, vegetables and coffee.</p>
+                    <button class="btn btn-small add-enquiry" data-product="Insecticides and Fungicides" type="button">Ask about this</button>
+                </div>
+            </article>
+            <article class="product-card" data-category="pesticide">
+                <img class="product-img" src="images/pesticides.jpg" alt="Acaricides, termiticides and rodenticides products">
+                <div class="product-body">
+                    <span class="tag">Pesticide</span>
+                    <h3>Acaricides, Termiticides &amp; Rodenticides</h3>
+                    <p>Specialist products for mites, termites and rodent control on the farm.</p>
+                    <button class="btn btn-small add-enquiry" data-product="Acaricides, Termiticides and Rodenticides" type="button">Ask about this</button>
+                </div>
+            </article>
+
+            <!-- Seeds & fertilizers -->
+            <article class="product-card" data-category="seeds">
+                <img class="product-img" src="images/seeds-maize.jpg" alt="Maize, bean and vegetable seeds">
+                <div class="product-body">
+                    <span class="tag">Seeds</span>
+                    <h3>Maize, Bean &amp; Vegetable Seeds</h3>
+                    <p>Quality planting seed for common crops grown around Kayabwe.</p>
+                    <button class="btn btn-small add-enquiry" data-product="Maize, Bean and Vegetable Seeds" type="button">Ask about this</button>
+                </div>
+            </article>
+            <article class="product-card" data-category="seeds">
+                <img class="product-img" src="images/grains.jpg" alt="Millet, groundnuts and other grains">
+                <div class="product-body">
+                    <span class="tag">Seeds / Grains</span>
+                    <h3>Millet, Groundnuts &amp; Other Grains</h3>
+                    <p>Seed and grain options including millet and groundnuts (gnuts).</p>
+                    <button class="btn btn-small add-enquiry" data-product="Millet, Groundnuts and Grains" type="button">Ask about this</button>
+                </div>
+            </article>
+            <article class="product-card" data-category="seeds">
+                <img class="product-img" src="https://esaramsbiotech.com/wp-content/uploads/2024/11/ORGANIC-MANURE-scaled.jpg" alt="Fertilizer bags and organic manure">
+                <div class="product-body">
+                    <span class="tag">Fertilizer</span>
+                    <h3>Fertilizers &amp; Organic Manure</h3>
+                    <p>NPK, urea, foliar feeds and organic manure to feed your soil.</p>
+                    <button class="btn btn-small add-enquiry" data-product="Fertilizers and Organic Manure" type="button">Ask about this</button>
+                </div>
+            </article>
+
+            <!-- Irrigation -->
+            <article class="product-card" data-category="irrigation">
+                <img class="product-img" src="https://www.nationalmaintenance.com/wp-content/uploads/2017/11/452163.jpg" alt="Water pump and irrigation pipes">
+                <div class="product-body">
+                    <span class="tag">Irrigation</span>
+                    <h3>Water Pumps, Hoses &amp; Pipes</h3>
+                    <p>Pumps and piping for moving water to the field.</p>
+                    <button class="btn btn-small add-enquiry" data-product="Water Pumps, Hoses and Pipes" type="button">Ask about this</button>
+                </div>
+            </article>
+            <article class="product-card" data-category="irrigation">
+                <img class="product-img" src="images/home.jpg" alt="Drip irrigation and sprinklers">
+                <div class="product-body">
+                    <span class="tag">Irrigation</span>
+                    <h3>Drip Kits &amp; Sprinklers</h3>
+                    <p>Drip irrigation kits and sprinklers for efficient watering.</p>
+                    <button class="btn btn-small add-enquiry" data-product="Drip Kits and Sprinklers" type="button">Ask about this</button>
+                </div>
+            </article>
+
+        </div>
+        <p style="text-align:center;margin-top:20px;font-size:0.85rem;color:var(--muted);">
+            Ask in-shop or on WhatsApp for current stock and prices. We advise on the right product for your crop.
+        </p>
+    </section>
+
+    <!-- Signature tools -->
+    <section class="section light-section">
+        <div class="section-heading">
+            <p class="eyebrow">Helpful tools</p>
+            <h2>Crop advisor &amp; dosage helper</h2>
+            <p>Quick guidance - then confirm with our staff before you buy or spray.</p>
+        </div>
+        <div class="tools-grid">
+            <div class="tool-card">
+                <h2>Crop Advisor</h2>
+                <p>Select your crop to see recommended product types.</p>
+                <label for="cropSelect">Crop</label>
+                <select id="cropSelect">
+                    <option value="">- Choose a crop -</option>
+                    <option value="maize">Maize</option>
+                    <option value="beans">Beans</option>
+                    <option value="vegetables">Vegetables</option>
+                    <option value="coffee">Coffee</option>
+                </select>
+                <div class="result-box" id="cropResult" hidden>
+                    <h3 id="cropTitle">Recommendation</h3>
+                    <p id="cropAdvice"></p>
+                    <p style="margin-top:8px;"><span id="cropStatus" class="status ok"></span></p>
+                </div>
+            </div>
+            <div class="tool-card">
+                <h2>Dosage Calculator</h2>
+                <p>Estimate how much product you need for your field size.</p>
+                <label for="productType">Product type</label>
+                <select id="productType">
+                    <option value="fertilizer">Fertilizer (kg per acre)</option>
+                    <option value="herbicide">Herbicide (litres per acre)</option>
+                    <option value="insecticide">Insecticide (ml per acre)</option>
+                </select>
+                <label for="fieldSize">Field size (acres)</label>
+                <input type="number" id="fieldSize" min="0.25" max="50" step="0.25" value="1">
+                <p id="calcError" class="error"></p>
+                <div class="result-box">
+                    <h3>Estimated amount needed</h3>
+                    <p id="calcResult">Enter field size and select a product type.</p>
+                </div>
+                <small style="display:block;margin-top:10px;color:var(--muted);">Example rates only. Always follow the label and ask us.</small>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+        <div class="section-heading">
+            <p class="eyebrow">Questions</p>
+            <h2>Frequently asked questions</h2>
+        </div>
+        <div class="faq-list" id="faqList">
+            <div class="faq-item">
+                <button class="faq-question" type="button" aria-expanded="false">
+                    <span>Do you deliver or only sell from the shop?</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>We mainly serve customers from the shop in Kayabwe. For larger orders, message us on WhatsApp (+256 700 142 073) and we will advise on collection or possible delivery options.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question" type="button" aria-expanded="false">
+                    <span>Can you advise which chemical is right for my crop?</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Yes. Tell us the crop, the problem (weeds, insects or disease) and the stage of the plant. We recommend suitable products and explain basic dosage and safety. Always follow the product label.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question" type="button" aria-expanded="false">
+                    <span>What are your opening hours?</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>We are open every day from 7:00 am to 6:00 pm.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question" type="button" aria-expanded="false">
+                    <span>Do you sell protective gear?</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Yes. We stock overalls, gumboots, gloves and related protective items so you can apply chemicals more safely.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question" type="button" aria-expanded="false">
+                    <span>Can I order on WhatsApp?</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Yes. Send a message to +256 700 142 073 with the product you need. We will confirm availability and price. You can also use the contact form on this website - it opens WhatsApp with your message ready.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-bar">
+        <h2>Need a product or advice today?</h2>
+        <p>WhatsApp or call +256 700 142 073 - Kayabwe, Mpigi District.</p>
+        <a href="contact.html" class="btn btn-accent">Contact / WhatsApp</a>
+    </section>
+</main>
+
+<footer>
+    <p><strong>Mj Agro Inputs</strong> - Your Trusted Partner in Agricultural Success.</p>
+    <p>Kayabwe, Mpigi District · Tel / WhatsApp: +256 700 142 073 · Open everyday 7:00 am - 6:00 pm</p>
+    <p class="small">© <span class="year"></span> Mj Agro Inputs. Website by Nuwabiine Carolyne | Reg_No: 2026-B221-13356 <br> Web Development Practical Examination, Uganda Martyrs University.</p>
+</footer>
+
+</body>
+</html>
